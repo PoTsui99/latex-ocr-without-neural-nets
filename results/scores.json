@@ -1,0 +1,122 @@
+{
+  "im2latex_100k_test": {
+    "samples": 10284,
+    "total_rows": 10355,
+    "seconds_6_workers": 65.07,
+    "ms_per_formula_wall": 6.33,
+    "ms_per_formula_single_core_crop": 9.6,
+    "normalized": {
+      "im2latex_bleu": 75.95,
+      "unimer_bleu": 0.7698,
+      "edit_dis": 0.1492,
+      "edit_sim": 85.08,
+      "str_em_nospace": 15.25
+    },
+    "raw": {
+      "im2latex_bleu": 73.42,
+      "unimer_bleu": 0.7462,
+      "edit_dis": 0.1691,
+      "edit_sim": 83.09,
+      "str_em_nospace": 13.12
+    },
+    "no_spacing_tokens": {
+      "im2latex_bleu": 79.53,
+      "unimer_bleu": 0.8089,
+      "edit_dis": 0.1258,
+      "edit_sim": 87.42,
+      "str_em_nospace": 27.81
+    },
+    "visual_rendered_120": {
+      "compile_rate": 100.0,
+      "img_em": 19.83,
+      "img_em_nows": 34.48,
+      "img_edit_sim": 77.23,
+      "scored": 116
+    }
+  },
+  "unimer_test_zero_shot": {
+    "SPE": {
+      "description": "Simple Printed Expressions",
+      "samples": 6762,
+      "seconds_6_workers": 23.79,
+      "ms_per_formula_wall": 3.52,
+      "bleu": 0.5628,
+      "edit_dis": 0.2914,
+      "edit_sim": 70.86,
+      "str_em_nospace": 5.66,
+      "nosp_bleu": 0.5917,
+      "nosp_edit_dis": 0.2758
+    },
+    "SCE": {
+      "description": "Screen-Captured Expressions",
+      "samples": 4742,
+      "seconds_6_workers": 8.09,
+      "ms_per_formula_wall": 1.71,
+      "bleu": 0.4727,
+      "edit_dis": 0.3885,
+      "edit_sim": 61.15,
+      "str_em_nospace": 21.53,
+      "nosp_bleu": 0.4933,
+      "nosp_edit_dis": 0.3799
+    },
+    "CPE": {
+      "description": "Complex Printed Expressions",
+      "samples": 5921,
+      "seconds_6_workers": 68.11,
+      "ms_per_formula_wall": 11.5,
+      "bleu": 0.4102,
+      "edit_dis": 0.4752,
+      "edit_sim": 52.48,
+      "str_em_nospace": 0.08,
+      "nosp_bleu": 0.4209,
+      "nosp_edit_dis": 0.471
+    }
+  },
+  "ablation_im2latex_dev500": [
+    {
+      "variant": "Full system",
+      "ms_per_formula": 9.6,
+      "im2latex_bleu": 75.73,
+      "nosp_bleu": 79.35,
+      "edit_dis": 0.1455,
+      "edit_sim": 85.45,
+      "str_em_nospace": 15.6
+    },
+    {
+      "variant": "w/o RBF kernel ridge (linear + proto only)",
+      "ms_per_formula": 9.6,
+      "im2latex_bleu": 74.86,
+      "nosp_bleu": 78.44,
+      "edit_dis": 0.1535,
+      "edit_sim": 84.65,
+      "str_em_nospace": 14.8
+    },
+    {
+      "variant": "w/o Local baseline geometry rescoring",
+      "ms_per_formula": 9.3,
+      "im2latex_bleu": 74.97,
+      "nosp_bleu": 78.53,
+      "edit_dis": 0.1521,
+      "edit_sim": 84.79,
+      "str_em_nospace": 14.0
+    },
+    {
+      "variant": "w/o Hairline binarization (standard Otsu)",
+      "ms_per_formula": 9.9,
+      "im2latex_bleu": 73.15,
+      "nosp_bleu": 76.58,
+      "edit_dis": 0.1724,
+      "edit_sim": 82.76,
+      "str_em_nospace": 11.0
+    },
+    {
+      "variant": "w/o Implied-baseline typography (bbox only)",
+      "ms_per_formula": 9.5,
+      "im2latex_bleu": 70.01,
+      "nosp_bleu": 73.37,
+      "edit_dis": 0.1788,
+      "edit_sim": 82.12,
+      "str_em_nospace": 10.0
+    }
+  ]
+}

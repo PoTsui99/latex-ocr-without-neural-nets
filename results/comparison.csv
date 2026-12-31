@@ -1,0 +1,17 @@
+benchmark,subset,samples,system,paradigm,params_or_index,real_train_images,bleu,edit_dis,img_edit_sim,img_em,img_em_nows
+IM2LATEX-100K,Official Test,10284,InftyReader (INFTY),Commercial Classical Heuristic,Rule + Commercial DB,0,66.65,,53.82,15.60,26.66
+IM2LATEX-100K,Official Test,10284,LaTeX OCR Without Neural Nets (Ours),Closed-Form Ridge + TeX Geometry,4.93 MB (0 Neural Nets),0,75.95,0.1492,77.23,19.83,34.48
+IM2LATEX-100K,Official Test (Visible Tokens),10284,LaTeX OCR Without Neural Nets (Ours),Closed-Form Ridge + TeX Geometry,4.93 MB (0 Neural Nets),0,79.53,0.1258,77.23,19.83,34.48
+IM2LATEX-100K,Official Test,10284,WYGIWYS (im2markup),Neural CNN + Attention LSTM,~9.5M params,83883,87.73,,87.60,77.46,79.88
+UniMER-Test,SCE (Screen-Captured),4742,Pix2tex (LaTeX-OCR),Neural ViT + Transformer,~25M params,100K+,0.0920,0.8170,,,
+UniMER-Test,SCE (Screen-Captured),4742,Texify,Neural Vision Transformer,~300M params,500K+,0.4200,0.3900,,,
+UniMER-Test,SCE (Screen-Captured),4742,LaTeX OCR Without Neural Nets (Ours),Closed-Form Ridge + TeX Geometry,4.93 MB (0 Neural Nets),0,0.4727,0.3885,,,
+UniMER-Test,SCE (Screen-Captured),4742,UniMERNet,Neural Swin + mBART,~325M params,1.06M,0.6160,0.2290,,,
+UniMER-Test,SPE (Simple Printed),6762,LaTeX OCR Without Neural Nets (Ours),Closed-Form Ridge + TeX Geometry,4.93 MB (0 Neural Nets),0,0.5628,0.2914,,,
+UniMER-Test,SPE (Simple Printed),6762,Pix2tex (LaTeX-OCR),Neural ViT + Transformer,~25M params,100K+,0.8730,0.0880,,,
+UniMER-Test,SPE (Simple Printed),6762,Texify,Neural Vision Transformer,~300M params,500K+,0.9060,0.0610,,,
+UniMER-Test,SPE (Simple Printed),6762,UniMERNet,Neural Swin + mBART,~325M params,1.06M,0.9170,0.0580,,,
+UniMER-Test,CPE (Complex Printed),5921,LaTeX OCR Without Neural Nets (Ours),Closed-Form Ridge + TeX Geometry,4.93 MB (0 Neural Nets),0,0.4102,0.4752,,,
+UniMER-Test,CPE (Complex Printed),5921,Pix2tex (LaTeX-OCR),Neural ViT + Transformer,~25M params,100K+,0.6550,0.4080,,,
+UniMER-Test,CPE (Complex Printed),5921,Texify,Neural Vision Transformer,~300M params,500K+,0.6900,0.2300,,,
+UniMER-Test,CPE (Complex Printed),5921,UniMERNet,Neural Swin + mBART,~325M params,1.06M,0.9160,0.0600,,,

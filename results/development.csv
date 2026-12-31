@@ -1,0 +1,10 @@
+iteration,split,ms_per_formula,im2latex_bleu,nosp_bleu,unimer_bleu,edit_dis,edit_sim,nosp_edit_sim,key_change
+v1,dev200,37.80,52.90,56.10,0.5412,0.3316,66.84,69.50,Initial Otsu binarization + 332-class ridge + recursive bbox parser
+v2,dev200,48.20,47.30,50.40,0.4890,0.3620,63.80,66.20,Naive accent greedy matching (over-triggered on superscript minus)
+v3,dev200,59.58,71.07,74.63,0.7229,0.1738,82.62,85.42,Hairline-preserving binarization + broken-serif repair + safe accents (+23.8 BLEU)
+v4,dev200,59.66,74.27,77.92,0.7579,0.1539,84.61,87.44,Knuth Appendix G implied-baseline typography + multi-line arrays
+v5,dev200,67.07,76.37,80.10,0.7789,0.1522,84.78,87.62,Tall-delimiter matrices + cavity-verified radicals + slanted italic i/j dot join
+v6,dev200,61.55,76.03,79.74,0.7736,0.1511,84.89,87.76,Double vertical bar || join + column alignment inference
+v7,dev200,51.46,75.81,79.52,0.7723,0.1468,85.32,88.21,Non-recursive fraction bbox lookahead inside tall delimiters
+v8,dev200,54.22,76.75,80.52,0.7799,0.1429,85.71,88.60,TeX fraction width-dominance invariant + roof-before-tilde accent classifier
+v8_vec,dev200,10.02,76.75,80.52,0.7799,0.1429,85.71,88.60,C-vectorized 3D prototype tensor gather + batch pre-split scoring (5.4x speedup)

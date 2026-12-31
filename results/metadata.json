@@ -1,0 +1,45 @@
+{
+  "project": "latex-ocr-without-neural-nets",
+  "core_files": {
+    "glyph.py": 27,
+    "bank.py": 70,
+    "latex_ocr.py": 71,
+    "train.py": 213,
+    "segment.py": 379,
+    "parse.py": 525,
+    "total_lines": 1285
+  },
+  "synthetic_index": {
+    "file": "math.npz",
+    "size_bytes": 4931284,
+    "size_mb": 4.93,
+    "symbol_classes": 332,
+    "tex_font_families": [
+      "cm",
+      "lmodern",
+      "newtx",
+      "mathpazo",
+      "stix2",
+      "fourier",
+      "cmbright",
+      "txfonts"
+    ],
+    "font_dpi_sheets": 13,
+    "base_templates": 4849,
+    "synthetic_training_samples": 50355,
+    "feature_dim": 513,
+    "linear_ridge_lambda": 1.4,
+    "rbf_kernel_ridge_lambda": 2.2,
+    "rbf_gamma": 10.0,
+    "real_training_images_used": 0,
+    "neural_network_parameters": 0
+  },
+  "evaluation": {
+    "total_held_out_test_formulas": 27709,
+    "im2latex_100k_test_samples": 10284,
+    "unimer_spe_samples": 6762,
+    "unimer_sce_samples": 4742,
+    "unimer_cpe_samples": 5921,
+    "single_core_latency_ms": 10.13
+  }
+}
